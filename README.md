@@ -49,7 +49,7 @@ Deal with object composition and structure, ensuring that different parts of a s
 * Adapter
 * Bridge
 * Composite
-* Decorator
+* [Decorator](structural_patterns/Decorator/README.md)  ✅ *(to be clarify)*
 * Facade
 * Flyweight
 * Proxy
